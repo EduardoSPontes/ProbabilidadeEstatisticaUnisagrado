@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portal de Estatística e Probabilidade</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-slate-100 scroll-smooth">
+<nav class="fixed top-0 left-0 w-full bg-white text-stone-800 shadow-md z-50 border-b-4 border-red-600">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex justify-between items-center p-4">
+                
+                <div class="flex items-center gap-3">
+                    <a href="#inicio" class="flex items-center">
+                        <img src="topo-organizacional-provisorio.jpg" 
+                             alt="Logo UNISAGRADO" 
+                             class="h-12 w-auto object-contain" />
+                    </a>
+                    <span class="text-sm font-semibold text-stone-400 hidden sm:inline border-l border-stone-300 pl-3">
+                        Estatística
+                    </span>
+                </div>
+
+                <div class="hidden lg:flex gap-8 font-medium">
+                    <a href="#inicio" class="hover:text-red-600 transition-colors">Início</a>
+                    <a href="#conteudo" class="hover:text-red-600 transition-colors">Conteúdo</a>
+                    <a href="#calculadora" class="hover:text-red-600 transition-colors">Calculadora</a>
+                    <a href="#graficos" class="hover:text-red-600 transition-colors">Gráficos</a>
+                    <a href="#exercicios" class="hover:text-red-600 transition-colors">Exercícios</a>
+                    <a href="#galeria" class="hover:text-red-600 transition-colors">Lousas</a>
+                </div>
+                
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="min-h-screen flex justify-center items-center bg-gradient-to-br from-stone-900 via-stone-800 to-red-950 text-white pt-20">
+        <div class="max-w-5xl text-center px-8">
+            <h1 class="text-6xl font-black mb-8 tracking-tight">
+                 Portal de Estatística e Probabilidade
+            </h1>
+            
+            <p class="text-xl leading-relaxed text-stone-300 max-w-3xl mx-auto">
+                Aprenda Estatística e Probabilidade de forma simples, organizada e prática com a excelência do ensino.
+            </p>
+
+            <div class="mt-10 flex justify-center gap-6 flex-wrap">
+                <a href="#conteudo" class="bg-red-600 text-white font-bold px-8 py-4 rounded-lg shadow-lg hover:bg-red-700 hover:scale-105 duration-300">
+                    Começar
+                </a>
+                <a href="#calculadora" class="bg-white text-stone-900 font-bold px-8 py-4 rounded-lg shadow-lg hover:bg-stone-100 hover:scale-105 duration-300 border border-stone-200">
+                    Calculadora
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cards -->
+
+    <section class="max-w-7xl mx-auto py-20 px-6">
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <div class="bg-white rounded-3xl shadow-xl p-8">
+
+                <h2 class="text-4xl mb-4">📚</h2>
+
+                <h3 class="font-bold text-2xl mb-3">
+
+                    Conteúdo
+
+                </h3>
+
+                <p>
+
+                    Resumo completo dos principais conceitos.
+
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl p-8">
+
+                <h2 class="text-4xl mb-4">🧮</h2>
+
+                <h3 class="font-bold text-2xl mb-3">
+
+                    Calculadora
+
+                </h3>
+
+                <p>
+
+                    Média, Moda, Mediana e Desvio Padrão.
+
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl p-8">
+
+                <h2 class="text-4xl mb-4">📊</h2>
+
+                <h3 class="font-bold text-2xl mb-3">
+
+                    Gráficos
+
+                </h3>
+
+                <p>
+
+                    Visualizações interativas.
+
+                </p>
+
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-xl p-8">
+
+                <h2 class="text-4xl mb-4">📝</h2>
+
+                <h3 class="font-bold text-2xl mb-3">
+
+                    Exercícios
+
+                </h3>
+
+                <p>
+
+                    Questões resolvidas e propostas.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Conteúdo -->
+
+    <section id="conteudo"
+        class="max-w-7xl mx-auto py-16 px-6">
+
+        <h2 class="text-5xl font-bold mb-10">
+
+             Estatística Descritiva
+
+        </h2>
+
+        <div class="bg-white rounded-3xl shadow-xl p-10">
+
+            <h3 class="text-3xl font-bold mb-6">
+
+                O que é Estatística?
+
+            </h3>
+
+            <p class="leading-9 text-lg">
+
+                Estatística é a ciência responsável pela coleta,
+                organização, análise e interpretação de dados.
+
+                Seu objetivo é transformar dados em informações úteis
+                para tomada de decisão.
+
+            </p>
+
+            <br>
+
+            <h3 class="text-3xl font-bold">
+
+                População
+
+            </h3>
+
+            <p class="leading-9 mt-4">
+
+                Conjunto completo de elementos que possuem uma
+                característica em comum.
+
+            </p>
+
+            <br>
+
+            <h3 class="text-3xl font-bold">
+
+                Amostra
+
+            </h3>
+
+            <p class="leading-9 mt-4">
+
+                Subconjunto representativo da população.
+
+            </p>
+
+            <br>
+
+            <h3 class="text-3xl font-bold">
+
+                Variáveis
+
+            </h3>
+
+            <ul class="list-disc pl-10 mt-5 leading-9">
+
+                <li>Qualitativa Nominal</li>
+
+                <li>Qualitativa Ordinal</li>
+
+                <li>Quantitativa Discreta</li>
+
+                <li>Quantitativa Contínua</li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+<section id="aula04" class="max-w-7xl mx-auto py-16 px-6">
+    <h2 class="text-5xl font-bold mb-8"> Medidas de Tendência Central</h2>
+    <div class="bg-white rounded-3xl shadow-xl p-10 space-y-8">
+        <p class="text-lg leading-8">
+            As medidas de tendência central servem para localizar o centro de um conjunto de dados, resumindo-o em um único valor representativo.
+        </p>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-blue-50 p-6 rounded-2xl border-t-4 border-blue-600">
+                <h3 class="text-2xl font-bold mb-3 text-blue-900">Média Aritmética ($\bar{x}$)</h3>
+                <p class="text-slate-700">É o ponto de equilíbrio dos dados. Obtida somando todos os valores e dividindo pelo número total de elementos ($n$).</p>
+                <div class="mt-4 bg-white p-3 rounded-xl text-center font-mono text-sm border">
+                    $$\bar{x} = \frac{\sum x_i}{n}$$
+                </div>
+            </div>
+
+            <div class="bg-indigo-50 p-6 rounded-2xl border-t-4 border-indigo-600">
+                <h3 class="text-2xl font-bold mb-3 text-indigo-900">Mediana ($Md$)</h3>
+                <p class="text-slate-700">É o valor exato que divide o conjunto de dados ordenados (Rol) em duas partes iguais (50% menores e 50% maiores).</p>
+                <p class="mt-2 text-xs text-indigo-700 font-semibold">💡 Se $n$ for par, faz-se a média dos dois valores centrais.</p>
+            </div>
+
+            <div class="bg-purple-50 p-6 rounded-2xl border-t-4 border-purple-600">
+                <h3 class="text-2xl font-bold mb-3 text-purple-900">Moda ($Mo$)</h3>
+                <p class="text-slate-700">É o valor ou categoria que ocorre com maior frequência no conjunto de dados.</p>
+                <p class="mt-2 text-xs text-purple-700 font-semibold">💡 Pode ser amodal (sem moda), unimodal, bimodal ou multimodal.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="aula05" class="max-w-7xl mx-auto py-16 px-6">
+    <h2 class="text-5xl font-bold mb-8"> Separatrizes: Quartil, Decil e Percentil</h2>
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+        <p class="text-lg leading-8 mb-8">
+            As medidas separatrizes estendem o conceito da mediana, dividindo a distribuição dos dados ordenados em partes iguais de proporções menores.
+        </p>
+
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="border rounded-2xl p-6 hover:shadow-md transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="bg-amber-100 text-amber-800 font-bold px-3 py-1 rounded-lg text-sm">4 partes</span>
+                    <h3 class="text-2xl font-bold">Quartis ($Q_k$)</h3>
+                </div>
+                <p class="text-gray-600 text-sm mb-4">Dividem os dados em 4 partes iguais de 25% cada.</p>
+                <ul class="space-y-2 text-sm">
+                    <li><strong>$Q_1$:</strong> Primeiro Quartil (25% dos dados)</li>
+                    <li><strong>$Q_2$:</strong> Segundo Quartil (= Mediana / 50%)</li>
+                    <li><strong>$Q_3$:</strong> Terceiro Quartil (75% dos dados)</li>
+                </ul>
+            </div>
+
+            <div class="border rounded-2xl p-6 hover:shadow-md transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="bg-emerald-100 text-emerald-800 font-bold px-3 py-1 rounded-lg text-sm">10 partes</span>
+                    <h3 class="text-2xl font-bold">Decis ($D_k$)</h3>
+                </div>
+                <p class="text-gray-600 text-sm mb-4">Dividem os dados em 10 partes iguais de 10% cada.</p>
+                <ul class="space-y-2 text-sm">
+                    <li><strong>$D_1$:</strong> Divide no primeiro patamar de 10%</li>
+                    <li><strong>$D_5$:</strong> Quinto Decil (= Mediana / 50%)</li>
+                    <li><strong>$D_9$:</strong> Nono Decil (90% dos dados)</li>
+                </ul>
+            </div>
+
+            <div class="border rounded-2xl p-6 hover:shadow-md transition">
+                <div class="flex items-center gap-3 mb-4">
+                    <span class="bg-rose-100 text-rose-800 font-bold px-3 py-1 rounded-lg text-sm">100 partes</span>
+                    <h3 class="text-2xl font-bold">Percentis ($P_k$)</h3>
+                </div>
+                <p class="text-gray-600 text-sm mb-4">Dividem os dados em 100 partes iguais de 1% cada.</p>
+                <ul class="space-y-2 text-sm">
+                    <li>Muito utilizado em curvas de crescimento infantil ($P_{15}$, $P_{50}$, $P_{85}$).</li>
+                    <li><strong>$P_{50}$:</strong> Quincentésimo Percentil (= Mediana).</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="aula06" class="max-w-7xl mx-auto py-16 px-6">
+    <h2 class="text-5xl font-bold mb-8"> Medidas de Dispersão ou Variabilidade</h2>
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+        <p class="text-lg leading-8 mb-8">
+            As medidas de dispersão avaliam o grau de variabilidade ou instabilidade dos dados ao redor da média aritmética. Dois grupos podem ter a mesma média, mas comportamentos de dispersão completamente diferentes!
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-50 p-6 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3 text-slate-800">1. Amplitude Total ($R$)</h3>
+                <p class="text-gray-600 mb-3 text-sm">A diferença simples entre o maior valor encontrado e o menor valor do conjunto.</p>
+                <div class="bg-white p-3 rounded-xl border text-center font-mono font-bold text-blue-600 text-sm shadow-sm">
+                    $$R = X_{máx} - X_{mín}$$
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3 text-slate-800">2. Variância Amostral ($s^2$)</h3>
+                <p class="text-gray-600 mb-3 text-sm">Média aproximada dos quadrados dos desvios de cada dado em relação à média geral.</p>
+                <div class="bg-white p-3 rounded-xl border text-center font-mono font-bold text-blue-600 text-sm shadow-sm">
+                    $$s^2 = \frac{\sum (x_i - \bar{x})^2}{n - 1}$$
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3 text-slate-800">3. Desvio Padrão ($s$)</h3>
+                <p class="text-gray-600 mb-3 text-sm">A raiz quadrada da variância. Traz a unidade de medida de volta para a escala original dos dados.</p>
+                <div class="bg-white p-3 rounded-xl border text-center font-mono font-bold text-blue-600 text-sm shadow-sm">
+                    $$s = \sqrt{s^2}$$
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-6 rounded-2xl">
+                <h3 class="text-xl font-bold mb-3 text-slate-800">4. Coeficiente de Variabilidade ($CV$)</h3>
+                <p class="text-gray-600 mb-3 text-sm">Mede a dispersão de forma relativa (em percentual). Ótimo para comparar variáveis de naturezas distintas.</p>
+                <div class="bg-white p-3 rounded-xl border text-center font-mono font-bold text-blue-600 text-sm shadow-sm">
+                    $$CV = \left(\frac{s}{\bar{x}}\right) \times 100\%$$
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="aula10" class="max-w-7xl mx-auto py-16 px-6">
+    <h2 class="text-5xl font-bold mb-8">Distribuição Normal & Variável "z"</h2>
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+        <p class="text-lg leading-8 mb-6">
+            A Distribuição Normal (ou curva de Gauss) possui um formato simétrico de sino. Para calcular probabilidades nela, fazemos a <strong>padronização</strong> dos dados para encontrar o valor correspondente na tabela da variável padrão $z$.
+        </p>
+
+        <div class="bg-blue-50 rounded-xl p-6 mb-8 border-l-4 border-blue-600 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="max-w-xl">
+                <h3 class="text-2xl font-bold mb-2">Fórmula de Padronização ($z$)</h3>
+                <p class="text-sm text-gray-700">Transforma qualquer valor $x$ de uma distribuição normal com média $\mu$ e desvio padrão $\sigma$ em um equivalente padronizado.</p>
+            </div>
+            <div class="bg-white px-8 py-4 rounded-xl text-2xl font-mono border font-bold shadow-sm whitespace-nowrap">
+                $$z = \frac{x - \mu}{\sigma}$$
+            </div>
+        </div>
+
+        <h3 class="text-2xl font-bold mb-4">📍 Exemplo de Tabela da Variável $z$ (Área de $0$ a $z$)</h3>
+        <p class="text-sm text-gray-600 mb-4">Cruze a linha (inteiro e primeira decimal) com a coluna (segunda decimal) para encontrar a probabilidade acumulada.</p>
+        
+        <div class="overflow-x-auto">
+            <table class="w-full border-collapse border border-gray-200 text-sm text-center">
+                <thead class="bg-slate-800 text-white font-mono">
+                    <tr>
+                        <th class="p-2 border">z</th>
+                        <th class="p-2 border">0.00</th>
+                        <th class="p-2 border">0.01</th>
+                        <th class="p-2 border">0.02</th>
+                        <th class="p-2 border">0.03</th>
+                        <th class="p-2 border">0.04</th>
+                        <th class="p-2 border">0.05</th>
+                    </tr>
+                </thead>
+                <tbody class="font-mono">
+                    <tr class="hover:bg-slate-50">
+                        <td class="p-2 border bg-slate-100 font-bold">0.0</td>
+                        <td class="p-2 border">0.0000</td>
+                        <td class="p-2 border">0.0040</td>
+                        <td class="p-2 border">0.0080</td>
+                        <td class="p-2 border">0.0120</td>
+                        <td class="p-2 border">0.0160</td>
+                        <td class="p-2 border">0.0199</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 bg-blue-50/40">
+                        <td class="p-2 border bg-slate-100 font-bold">1.0</td>
+                        <td class="p-2 border">0.3413</td>
+                        <td class="p-2 border">0.3438</td>
+                        <td class="p-2 border">0.3461</td>
+                        <td class="p-2 border">0.3485</td>
+                        <td class="p-2 border">0.3508</td>
+                        <td class="p-2 border text-blue-600 font-bold bg-blue-100/50">0.3531</td>
+                    </tr>
+                    <tr class="hover:bg-slate-50">
+                        <td class="p-2 border bg-slate-100 font-bold">2.0</td>
+                        <td class="p-2 border">0.4772</td>
+                        <td class="p-2 border">0.4778</td>
+                        <td class="p-2 border">0.4783</td>
+                        <td class="p-2 border">0.4788</td>
+                        <td class="p-2 border">0.4793</td>
+                        <td class="p-2 border">0.4798</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="text-xs text-gray-500 mt-2 italic">Exemplo destacado: Para $z = 1.05$, a probabilidade/área entre a média e o ponto é $0.3531$ (ou $35.31\%$).</p>
+    </div>
+</section>
+<!-- Tabela de Frequência -->
+
+<section id="frequencia" class="max-w-7xl mx-auto py-16 px-6">
+
+    <h2 class="text-5xl font-bold mb-8">
+         Tabela de Distribuição de Frequência
+    </h2>
+
+    <div class="bg-white rounded-3xl shadow-xl p-10">
+
+        <p class="text-lg leading-8 mb-8">
+            A tabela de distribuição de frequência organiza os dados de
+            forma clara, mostrando quantas vezes cada valor aparece em um
+            conjunto de informações.
+        </p>
+
+        <div class="overflow-x-auto">
+
+            <table class="w-full border-collapse border border-gray-300 text-center">
+
+                <thead class="bg-blue-600 text-white">
+
+                    <tr>
+                        <th class="border p-3">Valor (x)</th>
+                        <th class="border p-3">Frequência (fi)</th>
+                        <th class="border p-3">Frequência Acumulada (Fac)</th>
+                        <th class="border p-3">Frequência Relativa (%)</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr class="hover:bg-gray-100">
+                        <td class="border p-3">1</td>
+                        <td class="border p-3">2</td>
+                        <td class="border p-3">2</td>
+                        <td class="border p-3">10%</td>
+                    </tr>
+
+                    <tr class="hover:bg-gray-100">
+                        <td class="border p-3">2</td>
+                        <td class="border p-3">4</td>
+                        <td class="border p-3">6</td>
+                        <td class="border p-3">20%</td>
+                    </tr>
+
+                    <tr class="hover:bg-gray-100">
+                        <td class="border p-3">3</td>
+                        <td class="border p-3">5</td>
+                        <td class="border p-3">11</td>
+                        <td class="border p-3">25%</td>
+                    </tr>
+
+                    <tr class="hover:bg-gray-100">
+                        <td class="border p-3">4</td>
+                        <td class="border p-3">6</td>
+                        <td class="border p-3">17</td>
+                        <td class="border p-3">30%</td>
+                    </tr>
+
+                    <tr class="hover:bg-gray-100">
+                        <td class="border p-3">5</td>
+                        <td class="border p-3">3</td>
+                        <td class="border p-3">20</td>
+                        <td class="border p-3">15%</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot class="bg-slate-100 font-bold">
+
+                    <tr>
+                        <td class="border p-3">Total</td>
+                        <td class="border p-3">20</td>
+                        <td class="border p-3">20</td>
+                        <td class="border p-3">100%</td>
+                    </tr>
+
+                </tfoot>
+
+            </table>
+
+        </div>
+
+        <div class="mt-8 bg-blue-50 rounded-xl p-6 border-l-4 border-blue-600">
+
+            <h3 class="text-2xl font-bold mb-3">
+                💡 Explicação
+            </h3>
+
+            <ul class="list-disc pl-6 space-y-2">
+
+                <li><strong>fi:</strong> frequência absoluta de cada valor.</li>
+
+                <li><strong>Fac:</strong> soma acumulada das frequências.</li>
+
+                <li><strong>Frequência Relativa:</strong> porcentagem que cada valor representa do total.</li>
+
+                <li><strong>Total:</strong> soma de todas as frequências (100%).</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Gráfico de Barras -->
+
+<section id="graficos" class="max-w-7xl mx-auto py-16 px-6">
+
+    <h2 class="text-5xl font-bold mb-8">
+        Gráfico de Barras
+    </h2>
+
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+
+        <p class="text-lg mb-6">
+            Representação gráfica da distribuição de frequência dos dados apresentados na tabela.
+        </p>
+
+        <div class="w-full h-[450px]">
+            <canvas id="graficoBarras"></canvas>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Histograma -->
+
+<section id="histograma" class="max-w-7xl mx-auto py-16 px-6">
+
+    <h2 class="text-5xl font-bold mb-8">
+         Histograma
+    </h2>
+
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+
+        <p class="text-lg leading-8 mb-6">
+            O histograma representa graficamente a distribuição dos dados por
+            intervalos de classe, permitindo visualizar a concentração e a
+            dispersão dos valores.
+        </p>
+
+        <div class="w-full h-[450px]">
+            <canvas id="histogramaChart"></canvas>
+        </div>
+
+        <div class="mt-8 bg-slate-50 rounded-xl p-6">
+
+            <h3 class="text-2xl font-bold mb-4">
+                📚 Exemplo
+            </h3>
+
+            <p>
+                Intervalos de Classe:
+            </p>
+
+            <ul class="list-disc ml-6 mt-3 space-y-2">
+                <li>0 - 10 → 3 elementos</li>
+                <li>10 - 20 → 7 elementos</li>
+                <li>20 - 30 → 12 elementos</li>
+                <li>30 - 40 → 8 elementos</li>
+                <li>40 - 50 → 5 elementos</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CALCULADORA ================= -->
+
+<section id="calculadora" class="max-w-7xl mx-auto py-20 px-6">
+
+    <h2 class="text-5xl font-bold mb-8">
+        Calculadora Estatística
+    </h2>
+
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+
+        <p class="text-lg mb-6">
+            Digite os valores separados por espaço, vírgula ou ponto e vírgula.
+        </p>
+
+        <textarea
+            id="dados"
+            rows="5"
+            class="w-full border rounded-xl p-4 text-lg"
+            placeholder="Exemplo: 10 8 7 5 9 6 8">
+        </textarea>
+
+        <div class="flex flex-wrap gap-4 mt-6">
+
+            <button
+                onclick="calcularEstatistica()"
+                class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-xl">
+
+                Calcular
+
+            </button>
+
+            <button
+                onclick="limparCalculadora()"
+                class="bg-gray-500 hover:bg-gray-600 text-white px-8 py-3 rounded-xl">
+
+                Limpar
+
+            </button>
+
+        </div>
+
+        <div
+            class="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Quantidade</h3>
+                <p id="qtd">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Soma</h3>
+                <p id="soma">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Média</h3>
+                <p id="media">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Moda</h3>
+                <p id="moda">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Mediana</h3>
+                <p id="mediana">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Mínimo</h3>
+                <p id="minimo">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Máximo</h3>
+                <p id="maximo">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Amplitude</h3>
+                <p id="amplitude">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Variância</h3>
+                <p id="variancia">-</p>
+            </div>
+
+            <div class="bg-slate-100 rounded-xl p-5">
+                <h3 class="font-bold">Desvio Padrão</h3>
+                <p id="desvio">-</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EXERCÍCIOS RESOLVIDOS ================= -->
+
+<section id="exercicios" class="max-w-7xl mx-auto py-20 px-6">
+
+    <h2 class="text-5xl font-bold mb-8">
+         Exercícios Resolvidos
+    </h2>
+
+    <div class="space-y-8">
+
+        <!-- Exercício 1 -->
+
+        <div class="bg-white rounded-3xl shadow-xl p-8">
+
+            <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                Exercício 1 - Média Aritmética
+            </h3>
+
+            <p>
+                Calcule a média dos valores:
+                <strong>8, 10, 7, 9 e 6</strong>.
+            </p>
+
+            <div class="mt-5 bg-slate-100 rounded-xl p-5">
+
+                <h4 class="font-bold mb-3">
+                    Resolução
+                </h4>
+
+                <p>Somando os valores:</p>
+
+                <pre class="mt-2">8 + 10 + 7 + 9 + 6 = 40</pre>
+
+                <p class="mt-3">
+                    Quantidade de valores:
+                </p>
+
+                <pre>n = 5</pre>
+
+                <p class="mt-3">
+                    Média:
+                </p>
+
+                <pre>40 ÷ 5 = 8</pre>
+
+                <p class="mt-4 font-bold text-green-600">
+                    ✅ Resposta: 8
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Exercício 2 -->
+
+        <div class="bg-white rounded-3xl shadow-xl p-8">
+
+            <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                Exercício 2 - Mediana
+            </h3>
+
+            <p>
+                Determine a mediana dos valores:
+                <strong>3, 5, 7, 8, 10</strong>.
+            </p>
+
+            <div class="mt-5 bg-slate-100 rounded-xl p-5">
+
+                <h4 class="font-bold mb-3">
+                    Resolução
+                </h4>
+
+                <p>
+                    Os dados já estão em ordem crescente:
+                </p>
+
+                <pre>3  5  7  8  10</pre>
+
+                <p class="mt-3">
+                    O valor central é:
+                </p>
+
+                <pre>7</pre>
+
+                <p class="mt-4 font-bold text-green-600">
+                    ✅ Resposta: 7
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Exercício 3 -->
+
+        <div class="bg-white rounded-3xl shadow-xl p-8">
+
+            <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                Exercício 3 - Moda
+            </h3>
+
+            <p>
+                Determine a moda dos valores:
+                <strong>2, 4, 4, 5, 6, 6, 6, 7</strong>.
+            </p>
+
+            <div class="mt-5 bg-slate-100 rounded-xl p-5">
+
+                <h4 class="font-bold mb-3">
+                    Resolução
+                </h4>
+
+                <p>
+                    Frequências:
+                </p>
+
+                <pre>
+2 → 1 vez
+4 → 2 vezes
+5 → 1 vez
+6 → 3 vezes
+7 → 1 vez
+                </pre>
+
+                <p class="mt-4 font-bold text-green-600">
+                    ✅ Moda = 6
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Exercício 4 -->
+
+        <div class="bg-white rounded-3xl shadow-xl p-8">
+
+            <h3 class="text-2xl font-bold text-blue-600 mb-4">
+                Exercício 4 - Variância e Desvio Padrão
+            </h3>
+
+            <p>
+                Calcule a variância e o desvio padrão dos valores:
+                <strong>4, 6, 8, 10, 12</strong>.
+            </p>
+
+            <div class="mt-5 bg-slate-100 rounded-xl p-5">
+
+                <h4 class="font-bold mb-3">
+                    Resolução
+                </h4>
+
+                <p>Média:</p>
+
+                <pre>(4 + 6 + 8 + 10 + 12) ÷ 5 = 8</pre>
+
+                <p class="mt-3">
+                    Quadrados das diferenças:
+                </p>
+
+                <pre>
+(4-8)² = 16
+(6-8)² = 4
+(8-8)² = 0
+(10-8)² = 4
+(12-8)² = 16
+                </pre>
+
+                <p class="mt-3">
+                    Soma = 40
+                </p>
+
+                <pre>Variância = 40 ÷ 5 = 8</pre>
+
+                <pre>Desvio Padrão = √8 ≈ 2,83</pre>
+
+                <p class="mt-4 font-bold text-green-600">
+                    ✅ Variância = 8 <br>
+                    ✅ Desvio Padrão ≈ 2,83
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= GALERIA DAS LOUSAS ================= -->
+
+<section id="galeria" class="max-w-7xl mx-auto py-20 px-6">
+
+    <h2 class="text-5xl font-bold mb-4">
+        Galeria das Lousas
+    </h2>
+
+    <p class="text-lg text-gray-600 mb-10">
+        Registro das explicações e resoluções apresentadas durante as aulas.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="gallery-card">
+            <img src="Fotos_Lousa/IMG-20260317-WA0016.jpg" alt="Lousa 1" onclick="abrirImagem(this.src)">
+        </div>
+
+        <div class="gallery-card">
+            <img src="Fotos_Lousa/IMG-20260303-WA0022.jpg" alt="Lousa 2" onclick="abrirImagem(this.src)">
+       
+        </div>
+
+        <div class="gallery-card">
+            <img src="Fotos_Lousa/IMG-20260317-WA0021.jpg" alt="Lousa 3" onclick="abrirImagem(this.src)">
+            
+        </div>
+
+        <div class="gallery-card">
+            <img src="Fotos_Lousa/IMG-20260324-WA0009.jpg" alt="Lousa 4" onclick="abrirImagem(this.src)">
+      
+        </div>
+
+        <div class="gallery-card">
+            <img src="Fotos_Lousa/IMG-20260428-WA0011.jpg" alt="Lousa 5" onclick="abrirImagem(this.src)">
+            
+        </div>
+
+        <div class="gallery-card">
+            <img src="Fotos_Lousa/IMG-20260324-WA0010.jpg" alt="Lousa 6" onclick="abrirImagem(this.src)">
+  
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Lightbox -->
+
+<!-- ================= LIGHTBOX ================= -->
+
+<div id="lightbox" class="lightbox">
+
+    <span class="fechar" onclick="fecharImagem()">&times;</span>
+
+    <button class="btn-lightbox btn-anterior" onclick="imagemAnterior()">
+        ❮
+    </button>
+
+    <img id="imagemLightbox" src="" alt="Imagem ampliada">
+
+    <button class="btn-lightbox btn-proxima" onclick="proximaImagem()">
+        ❯
+    </button>
+
+</div>
+
+<footer class="bg-stone-900 text-stone-300 py-10 border-t-4 border-red-600">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            
+            <div class="text-center md:text-left">
+                <p class="text-white font-bold text-lg tracking-wide">
+                    Portal de Estatística e Probabilidade
+                </p>
+                <p class="text-sm text-stone-400 mt-1">
+                    Desenvolvido para fins acadêmicos • UNISAGRADO
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 text-center md:text-right text-sm">
+                <div>
+                    <span class="block text-xs uppercase tracking-wider text-stone-500 font-bold">Orientação</span>
+                    <span class="text-white font-medium">Profª. Rosane Maria Lima Araujo</span>
+                </div>
+                <div class="border-t border-stone-800 sm:border-t-0 sm:border-l sm:border-stone-700 sm:pl-8 pt-3 sm:pt-0">
+                    <span class="block text-xs uppercase tracking-wider text-stone-500 font-bold">Desenvolvimento pelo Aluno</span>
+                    <span class="text-red-400 font-medium hover:text-red-300 transition-colors">Eduardo Santos Pontes</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 mt-8 pt-4 border-t border-stone-800 text-center text-xs text-stone-500">
+            <p>&copy; 2026 UNISAGRADO. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
